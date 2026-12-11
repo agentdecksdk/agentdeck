@@ -39,7 +39,7 @@
     "@types/react-dom": "^19.3.0",
     "agentation": "^3.0.2",
     "pagefind": "^1.5.2",
-    "shadcn": "^4.21.0",
+    "shadcn": "^4.24.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2"
   },
